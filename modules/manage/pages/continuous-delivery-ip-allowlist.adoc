@@ -1,0 +1,29 @@
+= Continuous Delivery IP allowlist
+:description: This page explains how access to the Continuous Delivery service is restricted to a list of IP addresses and how to request a change.
+
+The Continuous Delivery service of Bonita Cloud is only reachable from a dedicated list of public IP addresses.
+Requests coming from any other address are rejected with an `HTTP 403 Forbidden` error before they reach the service.
+
+NOTE: This restriction applies to the Continuous Delivery service only. It does not change the access to your Bonita AppRuntimes.
+
+== Which addresses are allowed
+
+* The public IP addresses of your organization, as provided to Bonitasoft.
+* The Bonitasoft addresses needed to operate the service.
+
+== Requesting a change of the allowed IP addresses
+
+You can ask to add, replace or remove the addresses of your organization at any time.
+
+=== Step 1: Open a case on the Customer Service Center
+
+Create a new case on the Customer Service Center and make sure to provide the following information:
+
+* The public IP addresses or ranges to allow, in CIDR notation (example: `203.0.113.10/32` or `203.0.113.0/24`).
+* The addresses or ranges to remove, if any.
+
+NOTE: Provide the public addresses seen from the Internet (the outgoing NAT or proxy address of your network), not the private addresses of your workstations.
+
+=== Step 2: Schedule the change
+
+Bonitasoft confirms the change with you and applies it. Check the access from your network once it is done.
