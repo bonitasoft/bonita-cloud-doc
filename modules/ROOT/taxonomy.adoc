@@ -10,6 +10,7 @@
  ** xref:manage:ldap-configuration.adoc[LDAP Synchronization setup]
  ** xref:manage:sso-configuration.adoc[Single Sign-On Configuration]
  ** xref:manage:url-customization.adoc[URL customization]
+ ** xref:manage:continuous-delivery-ip-allowlist.adoc[Continuous Delivery IP allowlist]
 * Continuous Delivery
  ** xref:continuous-delivery:overview.adoc[Overview]
  ** xref:continuous-delivery:access.adoc[Access]

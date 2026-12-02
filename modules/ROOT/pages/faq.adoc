@@ -45,6 +45,10 @@ Yes, Bonita Cloud supports several SSO protocols.
 
 Currently, Bonita Cloud's architecture is designed without support for client VPN configurations.
 
+=== From which networks can I access the Continuous Delivery service?
+
+Only from the public IP addresses registered for your subscription. The list can be changed on request, see xref:manage:continuous-delivery-ip-allowlist.adoc[Continuous Delivery IP allowlist].
+
 === Bonita licenses have a short-term expiration date. Do I need to worry about it?
 
 Bonita licenses on Bonita Cloud AppRuntimes are automatically renewed 10 days before their expiration date, as long as your subscription is active. You do not need to worry about it.

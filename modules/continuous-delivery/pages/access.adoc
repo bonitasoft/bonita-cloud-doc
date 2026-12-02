@@ -11,6 +11,12 @@ Access the URL and use the given credential to connect:
 image:login-page.png[,70%]
 
 
+== Network access
+
+The Continuous Delivery service is only accessible from a dedicated list of IP addresses.
+If you get an `HTTP 403 Forbidden` error, check that you connect from an allowed network.
+To change the list of allowed addresses, see xref:manage:continuous-delivery-ip-allowlist.adoc[Continuous Delivery IP allowlist].
+
 == Home page
 
 You land to this page:
